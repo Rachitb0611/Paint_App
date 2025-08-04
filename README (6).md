@@ -1,24 +1,24 @@
 
-# 🎨 Drawing App
+# Drawing App
 
 A simple browser-based drawing application built with HTML5 Canvas, JavaScript, and CSS. Users can draw freehand with a pen or eraser, or use tools like line, rectangle, and circle with customizable color, size, and fill options.
 
-🌐 **Live Demo:** [https://glowing-baklava-f6df28.netlify.app](https://glowing-baklava-f6df28.netlify.app)
+**Live Demo:** [https://glowing-baklava-f6df28.netlify.app](https://glowing-baklava-f6df28.netlify.app)
 
 ---
 
-## ✨ Features
+## Features
 
-- 🖊️ Pen and Eraser tools
-- 📏 Line, Circle, and Rectangle drawing tools
-- 🎨 Color picker to customize stroke or fill color
-- 🔧 Adjustable brush size (1–50px)
-- 🪄 Optional fill for shapes and freehand paths
-- 🧹 Clear button to reset canvas
+-  Pen and Eraser tools
+-  Line, Circle, and Rectangle drawing tools
+-  Color picker to customize stroke or fill color
+-  Adjustable brush size (1–50px)
+-  Optional fill for shapes and freehand paths
+-  Clear button to reset canvas
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 drawing-app/
@@ -31,7 +31,7 @@ drawing-app/
 
 ---
 
-## 🛠️ How to Run Locally
+## How to Run Locally
 
 1. Clone this repository:
    ```bash
@@ -48,14 +48,7 @@ drawing-app/
 
 ---
 
-## 📸 Screenshot
-
-![Screenshot](https://glowing-baklava-f6df28.netlify.app/screenshot.png)
-<sub>If hosting a screenshot, replace with actual image path or delete this section.</sub>
-
----
-
-## 🚀 Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
@@ -64,7 +57,7 @@ drawing-app/
 
 ---
 
-## 📌 Future Enhancements (Suggestions)
+## Future Enhancements (Suggestions)
 
 - Add undo/redo functionality
 - Save canvas as image
@@ -73,13 +66,13 @@ drawing-app/
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
@@ -87,4 +80,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 🧑‍💻 Author
 
-Made with ❤️ by [Your Name](https://github.com/your-username)
+Made with ❤️ by [Rachit](https://github.com/Rachitb0611)
